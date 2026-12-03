@@ -1,9 +1,7 @@
-import { defineConfig } from 'vite'
+import { defineConfig } from 'vite';
 
-// https://vite.dev/config/
+// Repo: riwi/documentacion-prueba (organización riwi.org)
+// GitHub Pages lo publicará en: https://riwi.github.io/documentacion-prueba/
 export default defineConfig({
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
-  },
-})
+  base: '/documentacion-prueba/',
+});
