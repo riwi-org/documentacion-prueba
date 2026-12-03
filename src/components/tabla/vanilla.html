@@ -1,0 +1,101 @@
+<style>
+  .tabla-wrapper {
+    overflow-x: auto;
+  }
+
+  .tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: system-ui, sans-serif;
+    font-size: 0.95rem;
+  }
+
+  .tabla caption {
+    text-align: left;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    font-size: 1.1rem;
+  }
+
+  .tabla th,
+  .tabla td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+  }
+
+  .tabla thead th {
+    background: #f8fafc;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #475569;
+  }
+
+  @media (max-width: 640px) {
+    .tabla thead {
+      display: none;
+    }
+
+    .tabla,
+    .tabla tbody,
+    .tabla tr,
+    .tabla td {
+      display: block;
+      width: 100%;
+    }
+
+    .tabla tr {
+      border-bottom: 1px solid #e2e8f0;
+      padding: 0.5rem 0;
+    }
+
+    .tabla td {
+      border: none;
+      padding: 0.25rem 1rem;
+    }
+
+    .tabla td::before {
+      content: attr(data-label);
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: #64748b;
+    }
+  }
+</style>
+
+<div class="tabla-wrapper">
+  <table class="tabla">
+    <caption>Equipo de desarrollo</caption>
+    <thead>
+      <tr>
+        <th scope="col">Nombre</th>
+        <th scope="col">Rol</th>
+        <th scope="col">Ciudad</th>
+        <th scope="col">Estado</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td data-label="Nombre">Ana Gómez</td>
+        <td data-label="Rol">Frontend</td>
+        <td data-label="Ciudad">Medellín</td>
+        <td data-label="Estado">Activa</td>
+      </tr>
+      <tr>
+        <td data-label="Nombre">Luis Pérez</td>
+        <td data-label="Rol">Backend</td>
+        <td data-label="Ciudad">Bogotá</td>
+        <td data-label="Estado">Activo</td>
+      </tr>
+      <tr>
+        <td data-label="Nombre">Marta Ruiz</td>
+        <td data-label="Rol">QA</td>
+        <td data-label="Ciudad">Cali</td>
+        <td data-label="Estado">En pausa</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
